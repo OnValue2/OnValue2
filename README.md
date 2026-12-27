@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:configuration:6bc2c02d -->
+## Configuration
+
+Runtime settings are read from configuration files and environment variables.
+
+- Use different configuration per environment.
+- Do not commit secrets, tokens or private keys.
+- Log the effective configuration at startup without printing secrets.
+<!-- /docs:configuration:6bc2c02d -->
